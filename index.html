@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPARK Sprint ⚡ 2-Week English + Future Skills Sprint for Kids (Ages 9–14)</title>
+<meta name="description" content="SPARK Sprint is a 2-week, in-person sprint for ages 9-14: real computer habits, thinking with AI, finding what they love, and presenting it all in English. Small batches of 5. Every parent gets a personal insight report.">
+<meta property="og:title" content="SPARK Sprint ⚡ Two weeks. Ten sessions. One confident kid.">
+<meta property="og:description" content="A 2-week English + future-skills sprint for ages 9-14. Real computer habits, AI thinking, a mini-project and a showcase — ending with a personal insight report for every parent.">
+<meta name="theme-color" content="#FF6B4A">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   SPARK SPRINT — sticker-book design system
+   Palette: cream paper + ink borders + coral / teal / yellow
+   ============================================================ */
+:root{
+  --paper:#FFF6E9;
+  --paper-2:#FFEDD3;
+  --ink:#29241D;
+  --ink-soft:rgba(41,36,29,.72);
+  --coral:#FF6B4A;
+  --coral-dk:#E5522F;
+  --teal:#0FB5A5;
+  --teal-dk:#0C9184;
+  --yellow:#FFC93C;
+  --sky:#5AB6FF;
+  --pink:#FF8FB1;
+  --purple:#8C6FFF;
+  --green:#25D366;
+  --white:#FFFDF8;
+  --bw:3px;
+  --shadow:6px 6px 0 var(--ink);
+  --shadow-sm:4px 4px 0 var(--ink);
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background-color:var(--paper);
+  background-image:radial-gradient(rgba(41,36,29,.055) 1.2px,transparent 1.2px);
+  background-size:22px 22px;
+  color:var(--ink);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--yellow);color:var(--ink)}
+img,svg{max-width:100%;vertical-align:middle}
+a{color:inherit}
+:focus-visible{outline:3px dashed var(--teal);outline-offset:3px;border-radius:8px}
+h1,h2,h3,h4,.disp{font-family:'Baloo 2','Nunito',system-ui,sans-serif;line-height:1.12;font-weight:800}
+.container{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:78px 0;scroll-margin-top:92px;position:relative}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;justify-content:center;
+  font-family:'Baloo 2','Nunito',sans-serif;font-weight:700;font-size:1.02rem;
+  border:var(--bw) solid var(--ink);border-radius:999px;
+  padding:13px 26px;cursor:pointer;text-decoration:none;color:var(--ink);
+  background:var(--white);box-shadow:var(--shadow-sm);
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+  position:relative;white-space:nowrap;
+}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn-wa{background:var(--green);color:#fff}
+.btn-wa svg{flex:none}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-yellow{background:var(--yellow)}
+.btn-ghost{background:transparent}
+.btn-sm{padding:9px 18px;font-size:.95rem;box-shadow:3px 3px 0 var(--ink)}
+.btn-lg{padding:16px 34px;font-size:1.15rem}
+
+/* ---------- chips & stickers ---------- */
+.chip{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--white);border:2.5px solid var(--ink);border-radius:999px;
+  padding:7px 15px;font-weight:800;font-size:.9rem;white-space:nowrap;
+  box-shadow:3px 3px 0 var(--ink);
+}
+.chip .dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink);flex:none}
+.sticker{
+  display:inline-block;background:var(--yellow);border:var(--bw) solid var(--ink);
+  border-radius:999px;padding:8px 20px;font-family:'Baloo 2',sans-serif;
+  font-weight:700;font-size:.92rem;letter-spacing:.05em;text-transform:uppercase;
+  box-shadow:var(--shadow-sm);transform:rotate(-1.6deg);
+}
+.card{
+  background:var(--white);border:var(--bw) solid var(--ink);
+  border-radius:var(--r);box-shadow:var(--shadow);
+}
+
+/* ---------- nav ---------- */
+.nav{
+  position:sticky;top:0;z-index:60;background:rgba(255,246,233,.94);
+  backdrop-filter:blur(6px);border-bottom:var(--bw) solid var(--ink);
+}
+.nav-in{display:flex;align-items:center;gap:18px;padding:12px 22px;max-width:1120px;margin:0 auto}
+.logo{
+  display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+  font-family:'Baloo 2',sans-serif;font-weight:800;font-size:1.22rem;
+  background:var(--yellow);border:var(--bw) solid var(--ink);border-radius:14px;
+  padding:5px 14px;box-shadow:3px 3px 0 var(--ink);transform:rotate(-1.4deg);
+}
+.logo .bolt{display:inline-block;transform:rotate(8deg)}
+.nav-links{display:flex;gap:22px;margin-left:auto;margin-right:6px}
+.nav-links a{
+  text-decoration:none;font-weight:800;font-size:.98rem;color:var(--ink-soft);
+  padding:4px 2px;border-bottom:3px solid transparent;transition:.15s;
+}
+.nav-links a:hover{color:var(--ink);border-bottom-color:var(--coral)}
+.nav-cta{margin-left:4px}
+
+/* ---------- hero ---------- */
+.hero{padding:64px 0 84px}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:54px;align-items:center}
+.eyebrow{margin-bottom:20px}
+.eyebrow .sticker{background:var(--teal);color:#fff}
+.hero-title{font-size:clamp(2.35rem,5.4vw,3.8rem);letter-spacing:-.01em;margin-bottom:18px}
+.hl{
+  display:inline-block;background:linear-gradient(180deg,transparent 58%,var(--yellow) 58%);
+  padding:0 8px;transform:rotate(-1.2deg);
+}
+.hl-2{
+  display:inline-block;background:linear-gradient(180deg,transparent 58%,var(--pink) 58%);
+  padding:0 8px;transform:rotate(1deg);
+}
+.lead{font-size:1.13rem;color:var(--ink-soft);max-width:540px;margin-bottom:26px;font-weight:600}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.cta-note{font-size:.92rem;font-weight:700;color:var(--ink-soft);margin-bottom:24px}
+.cta-note b{color:var(--ink)}
+.trust-row{display:flex;gap:10px;flex-wrap:wrap}
+.trust-row .chip{transform:rotate(-.6deg)}
+.trust-row .chip:nth-child(2n){transform:rotate(.9deg)}
+.d-coral{background:var(--coral)} .d-teal{background:var(--teal)}
+.d-yellow{background:var(--yellow)} .d-sky{background:var(--sky)}
+.d-pink{background:var(--pink)} .d-purple{background:var(--purple)}
+
+/* robot stage */
+.stage{
+  position:relative;padding:26px 22px 20px;transform:rotate(1.2deg);
+  background:var(--white);border:var(--bw) solid var(--ink);border-radius:26px;
+  box-shadow:var(--shadow);overflow:visible;
+}
+.tape{
+  position:absolute;width:92px;height:26px;background:rgba(255,201,60,.85);
+  border:2px solid rgba(41,36,29,.18);border-radius:4px;z-index:2;
+}
+.tape.tl{top:-13px;left:34px;transform:rotate(-7deg)}
+.tape.tr{top:-13px;right:34px;transform:rotate(6deg)}
+.bubble{
+  position:relative;background:var(--white);border:var(--bw) solid var(--ink);
+  border-radius:18px;padding:12px 16px;font-weight:800;font-size:.98rem;
+  max-width:290px;margin:0 auto 6px;box-shadow:3px 3px 0 var(--ink);
+}
+.bubble::after{
+  content:"";position:absolute;left:50%;bottom:-11px;width:16px;height:16px;
+  background:var(--white);border-right:var(--bw) solid var(--ink);border-bottom:var(--bw) solid var(--ink);
+  transform:translateX(-50%) rotate(45deg);
+}
+.sparky-wrap{display:flex;justify-content:center;padding:14px 0 4px}
+.sparky{animation:bob 4.2s ease-in-out infinite}
+.sparky .star-tw{animation:twinkle 1.8s ease-in-out infinite;transform-origin:center}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.72)}}
+.stage-badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.stage-badges .chip{font-size:.8rem;padding:5px 12px}
+.stage-badges .chip:nth-child(1){transform:rotate(-2deg);background:var(--paper-2)}
+.stage-badges .chip:nth-child(2){transform:rotate(1.6deg)}
+.stage-badges .chip:nth-child(3){transform:rotate(-1deg);background:var(--paper-2)}
+.doodle{position:absolute;pointer-events:none;z-index:1}
+.dd-star{top:-26px;right:-18px;animation:bob 5s ease-in-out infinite}
+.dd-squig{bottom:-24px;left:-20px;animation:bob 6.4s .6s ease-in-out infinite}
+.dd-ring{top:38%;left:-30px;animation:bob 7s .3s ease-in-out infinite}
+
+/* ---------- marquee ---------- */
+.marquee{
+  overflow:hidden;background:var(--ink);border-top:var(--bw) solid var(--ink);
+  border-bottom:var(--bw) solid var(--ink);padding:13px 0;
+}
+.mq-track{display:flex;width:max-content;animation:mq 26s linear infinite}
+.mq-track span{
+  font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--paper);
+  font-size:1.04rem;letter-spacing:.09em;white-space:nowrap;padding:0 20px;
+}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- section headers ---------- */
+.sec-head{text-align:center;max-width:680px;margin:0 auto 46px}
+.sec-head .sticker{margin-bottom:16px}
+.sec-tag-teal{background:var(--teal);color:#fff}
+.sec-tag-coral{background:var(--coral);color:#fff}
+.sec-tag-yellow{background:var(--yellow);color:var(--ink)}
+.sec-tag-sky{background:var(--sky);color:var(--ink)}
+.sec-title{font-size:clamp(1.95rem,4vw,2.7rem);margin-bottom:8px;display:inline-block}
+.squig{display:block;margin:2px auto 0}
+.sec-sub{font-size:1.06rem;color:var(--ink-soft);font-weight:600;margin-top:10px}
+
+/* ---------- why cards ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-card{padding:28px 26px;transform:rotate(-.5deg)}
+.why-card:nth-child(2){transform:rotate(.7deg)}
+.why-card:nth-child(3){transform:rotate(-.4deg)}
+.w-emoji{
+  width:58px;height:58px;border:var(--bw) solid var(--ink);border-radius:16px;
+  display:grid;place-items:center;font-size:1.7rem;margin-bottom:16px;
+  box-shadow:3px 3px 0 var(--ink);transform:rotate(-3deg);
+}
+.w-emoji.c1{background:var(--yellow)} .w-emoji.c2{background:var(--teal)} .w-emoji.c3{background:var(--coral)}
+.why-card h3{font-size:1.3rem;margin-bottom:8px}
+.why-card p{color:var(--ink-soft);font-weight:600;font-size:.98rem}
+
+/* ---------- journey (level map) ---------- */
+.jpath{position:relative;max-width:780px;margin:0 auto;padding-left:66px}
+.jpath::before{
+  content:"";position:absolute;left:21px;top:8px;bottom:8px;
+  border-left:4px dashed rgba(41,36,29,.34);
+}
+.world{display:flex;justify-content:flex-start;margin:34px 0 20px}
+.world .sticker{transform:rotate(-1.4deg)}
+.world.w2{justify-content:flex-end}
+.world.w2 .sticker{transform:rotate(1.4deg);background:var(--purple);color:#fff}
+.day{position:relative;margin-bottom:18px}
+.dot{
+  position:absolute;left:-66px;top:14px;width:46px;height:46px;border-radius:50%;
+  border:var(--bw) solid var(--ink);background:var(--yellow);
+  display:grid;place-items:center;font-family:'Baloo 2',sans-serif;
+  font-weight:800;font-size:1.02rem;box-shadow:3px 3px 0 var(--ink);z-index:2;
+}
+.day:nth-child(3n) .dot{background:var(--teal);color:#fff}
+.day:nth-child(3n+1) .dot{background:var(--coral);color:#fff}
+.day:nth-child(3n+2) .dot{background:var(--sky)}
+.day-card{
+  padding:16px 20px;cursor:pointer;transition:transform .15s ease;
+  user-select:none;
+}
+.day-card:hover{transform:translateX(4px)}
+.d-head{display:flex;align-items:center;gap:14px}
+.d-emoji{font-size:1.65rem;flex:none}
+.d-title{font-size:1.16rem;font-weight:800;font-family:'Baloo 2',sans-serif}
+.d-sub{font-size:.93rem;color:var(--ink-soft);font-weight:600}
+.chev{
+  margin-left:auto;font-size:1.2rem;transition:transform .3s ease;flex:none;
+  width:34px;height:34px;border:2.5px solid var(--ink);border-radius:50%;
+  display:grid;place-items:center;background:var(--paper-2);font-weight:800;
+}
+.day-card.open .chev{transform:rotate(90deg);background:var(--yellow)}
+.d-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s ease}
+.day-card.open .d-body{grid-template-rows:1fr}
+.d-body>div{overflow:hidden}
+.d-list{margin:12px 0 4px 6px;padding-left:20px;font-size:.96rem;font-weight:600;color:var(--ink-soft)}
+.d-list li{margin-bottom:4px}
+.takeaway{
+  display:inline-block;margin-top:10px;background:var(--paper-2);
+  border:2.5px dashed var(--ink);border-radius:12px;padding:6px 14px;
+  font-weight:800;font-size:.9rem;
+}
+.journey-hint{text-align:center;margin-top:26px;font-weight:800;color:var(--ink-soft);font-size:.95rem}
+
+/* ---------- try / demos ---------- */
+.try-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+.demo{padding:26px 24px;transform:rotate(-.4deg)}
+.demo:nth-child(2){transform:rotate(.5deg)}
+.demo-tag{
+  display:inline-block;background:var(--ink);color:var(--yellow);
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:.8rem;
+  border-radius:10px;padding:4px 12px;letter-spacing:.08em;margin-bottom:12px;
+  transform:rotate(-1.5deg);
+}
+.demo h3{font-size:1.28rem;margin-bottom:6px}
+.demo .scene{font-size:.97rem;color:var(--ink-soft);font-weight:700;margin-bottom:16px}
+.pp-toggle{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.pp-btn{
+  font-family:'Baloo 2',sans-serif;font-weight:700;font-size:.95rem;
+  border:2.5px solid var(--ink);border-radius:14px;padding:8px 16px;
+  background:var(--white);cursor:pointer;box-shadow:3px 3px 0 var(--ink);
+  transition:.15s;
+}
+.pp-btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.pp-btn.on{background:var(--yellow)}
+.pp-panel{display:none}
+.pp-panel.show{display:block;animation:popin .32s ease}
+.pp-panel .lbl{
+  font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-soft);margin-bottom:6px;
+}
+.pp-prompt{
+  background:var(--paper-2);border:2.5px solid var(--ink);border-radius:14px;
+  padding:12px 16px;font-weight:700;font-size:.98rem;margin-bottom:14px;
+}
+.pp-result{
+  background:#fff;border:2.5px dashed var(--ink);border-radius:14px;
+  padding:14px 16px;font-weight:600;font-size:.95rem;font-style:italic;
+  white-space:pre-line;margin-bottom:14px;
+}
+.verdict{
+  font-weight:800;font-size:.95rem;background:var(--paper-2);
+  border-radius:12px;padding:8px 14px;display:inline-block;
+}
+mark{background:transparent;padding:0 2px;border-radius:3px;font-style:normal}
+.m-role{box-shadow:inset 0 -10px 0 rgba(90,182,255,.45)}
+.m-ctx{box-shadow:inset 0 -10px 0 rgba(255,143,177,.5)}
+.m-fmt{box-shadow:inset 0 -10px 0 rgba(255,201,60,.6)}
+.m-x{box-shadow:inset 0 -10px 0 rgba(15,181,165,.4)}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.legend .chip{font-size:.78rem;padding:4px 11px;box-shadow:2px 2px 0 var(--ink)}
+.sf-btns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.sf-btn{
+  font-size:1.15rem;border:2.5px solid var(--ink);border-radius:14px;
+  background:var(--white);cursor:pointer;padding:8px 14px;
+  box-shadow:3px 3px 0 var(--ink);transition:.15s;
+}
+.sf-btn:hover{transform:translate(-1px,-2px)}
+.sf-btn.on{background:var(--yellow);transform:translate(-1px,-2px)}
+.sf-out{min-height:150px}
+.sf-card{
+  background:var(--paper-2);border:2.5px solid var(--ink);border-radius:16px;
+  padding:16px 18px;animation:popin .3s ease;
+}
+.sf-card .sf-line{font-weight:800;font-size:1.02rem;margin-bottom:8px}
+.sf-card .sf-build{
+  background:var(--white);border:2.5px dashed var(--ink);border-radius:12px;
+  padding:8px 12px;font-weight:700;font-size:.93rem;margin-bottom:10px;
+}
+.sf-card p{font-size:.92rem;color:var(--ink-soft);font-weight:600;margin:0}
+.sf-empty{
+  border:2.5px dashed rgba(41,36,29,.4);border-radius:16px;padding:26px 20px;
+  text-align:center;font-weight:700;color:var(--ink-soft);font-size:.95rem;
+}
+
+/* ---------- outcomes ---------- */
+.out-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.out-card{padding:28px 26px;transform:rotate(.4deg)}
+.out-card:nth-child(1){transform:rotate(-.6deg)}
+.out-card:nth-child(3){transform:rotate(-.4deg)}
+.out-emoji{
+  width:62px;height:62px;border:var(--bw) solid var(--ink);border-radius:50%;
+  display:grid;place-items:center;font-size:1.8rem;margin-bottom:16px;
+  box-shadow:3px 3px 0 var(--ink);background:var(--yellow);transform:rotate(-4deg);
+}
+.out-card:nth-child(2) .out-emoji{background:var(--teal)}
+.out-card:nth-child(3) .out-emoji{background:var(--coral)}
+.out-card h3{font-size:1.26rem;margin-bottom:8px}
+.out-card p{color:var(--ink-soft);font-weight:600;font-size:.97rem}
+.peek-btn{
+  margin-top:14px;background:var(--white);border:2.5px solid var(--ink);
+  border-radius:12px;padding:7px 14px;font-weight:800;font-family:'Baloo 2',sans-serif;
+  font-size:.9rem;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:.15s;
+}
+.peek-btn:hover{transform:translate(-1px,-1px)}
+.peek-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.peek-body.open{grid-template-rows:1fr}
+.peek-body>div{overflow:hidden}
+.report-parts{margin:14px 0 0;padding:0;list-style:none;counter-reset:rp}
+.report-parts li{
+  counter-increment:rp;display:flex;gap:12px;align-items:flex-start;
+  padding:9px 2px;font-weight:700;font-size:.93rem;border-top:2px dashed rgba(41,36,29,.2);
+}
+.report-parts li::before{
+  content:counter(rp);flex:none;width:30px;height:30px;border-radius:50%;
+  background:var(--teal);color:#fff;border:2.5px solid var(--ink);
+  display:grid;place-items:center;font-family:'Baloo 2',sans-serif;font-size:.9rem;
+}
+
+/* ---------- how it runs ---------- */
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:34px}
+.tile{padding:22px 20px;display:flex;gap:14px;align-items:flex-start}
+.tile-ic{
+  flex:none;width:50px;height:50px;border:var(--bw) solid var(--ink);border-radius:14px;
+  display:grid;place-items:center;font-size:1.45rem;box-shadow:3px 3px 0 var(--ink);
+  background:var(--paper-2);transform:rotate(-3deg);
+}
+.tile h4{font-size:1.02rem;margin-bottom:3px}
+.tile p{font-size:.93rem;color:var(--ink-soft);font-weight:700}
+.tile a{color:var(--teal-dk);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.how-cta{text-align:center}
+
+/* ---------- about ---------- */
+.about-card{padding:38px 36px;max-width:900px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start}
+.avatarV{
+  width:104px;height:104px;border-radius:50%;border:var(--bw) solid var(--ink);
+  background:var(--yellow);display:grid;place-items:center;
+  font-family:'Baloo 2',sans-serif;font-size:2.9rem;font-weight:800;
+  box-shadow:var(--shadow-sm);transform:rotate(-4deg);position:relative;
+}
+.avatarV::after{
+  content:"⭐";position:absolute;top:-14px;right:-16px;font-size:1.7rem;transform:rotate(14deg);
+}
+.about-card h3{font-size:1.6rem;margin-bottom:14px}
+.about-card p{color:var(--ink-soft);font-weight:600;font-size:1.01rem;margin-bottom:14px}
+.about-card p b{color:var(--ink)}
+.v-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+
+/* ---------- faq ---------- */
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{margin-bottom:16px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;gap:14px;padding:18px 22px;
+  background:var(--white);border:var(--bw) solid var(--ink);border-radius:18px;
+  box-shadow:var(--shadow-sm);cursor:pointer;font-family:'Baloo 2',sans-serif;
+  font-weight:700;font-size:1.06rem;text-align:left;transition:.15s;
+}
+.faq-q:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.faq-q .fq-ic{
+  flex:none;width:34px;height:34px;border-radius:50%;border:2.5px solid var(--ink);
+  display:grid;place-items:center;background:var(--yellow);font-size:1.05rem;
+  transition:transform .3s ease;
+}
+.faq-item.open .faq-q .fq-ic{transform:rotate(45deg);background:var(--coral);color:#fff}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a>div{overflow:hidden}
+.faq-a p{
+  padding:16px 22px 4px;color:var(--ink-soft);font-weight:600;font-size:.98rem;
+}
+
+/* ---------- final cta ---------- */
+.join-card{
+  background:var(--teal);border:var(--bw) solid var(--ink);border-radius:30px;
+  box-shadow:8px 8px 0 var(--ink);padding:56px 30px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.join-card::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 2px,transparent 2px);
+  background-size:26px 26px;pointer-events:none;
+}
+.join-card h2{color:#fff;font-size:clamp(2rem,4.6vw,3rem);margin-bottom:14px;position:relative}
+.join-card p{color:#fff;font-weight:700;font-size:1.08rem;max-width:560px;margin:0 auto 28px;position:relative}
+.join-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative}
+.join-alt{margin-top:22px;position:relative}
+.join-alt a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- footer ---------- */
+.foot{border-top:var(--bw) solid var(--ink);padding:36px 0 110px;background:var(--paper-2)}
+.foot-in{display:flex;gap:26px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.foot-links{display:flex;gap:20px;flex-wrap:wrap}
+.foot-links a{font-weight:800;font-size:.93rem;color:var(--ink-soft);text-decoration:none}
+.foot-links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.foot-note{font-size:.88rem;font-weight:700;color:var(--ink-soft)}
+
+/* ---------- floating WA ---------- */
+.wa-float{
+  position:fixed;right:20px;bottom:20px;z-index:70;width:62px;height:62px;
+  border-radius:50%;background:var(--green);border:var(--bw) solid var(--ink);
+  box-shadow:var(--shadow-sm);display:grid;place-items:center;color:#fff;
+  animation:pulse 2.6s ease-out infinite;transition:transform .15s;
+}
+.wa-float:hover{transform:translate(-2px,-2px) scale(1.05)}
+@keyframes pulse{
+  0%{box-shadow:4px 4px 0 var(--ink),0 0 0 0 rgba(37,211,102,.55)}
+  70%{box-shadow:4px 4px 0 var(--ink),0 0 0 16px rgba(37,211,102,0)}
+  100%{box-shadow:4px 4px 0 var(--ink),0 0 0 0 rgba(37,211,102,0)}
+}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@keyframes popin{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .stage{max-width:440px;margin:0 auto}
+  .why-grid,.out-grid,.how-grid{grid-template-columns:1fr 1fr}
+  .try-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+}
+@media (max-width:640px){
+  section{padding:60px 0}
+  .why-grid,.out-grid,.how-grid{grid-template-columns:1fr}
+  .jpath{padding-left:56px}
+  .jpath::before{left:16px}
+  .dot{left:-56px;width:40px;height:40px;font-size:.92rem}
+  .about-card{grid-template-columns:1fr;padding:28px 22px;text-align:left}
+  .cta-row .btn{width:100%}
+  .foot-in{justify-content:center;text-align:center}
+  .wa-float{right:14px;bottom:14px;width:56px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top">SPARK <span class="bolt">⚡</span> Sprint</a>
+    <nav class="nav-links">
+      <a href="#journey">The 10-Day Journey</a>
+      <a href="#try">Try It</a>
+      <a href="#outcomes">Outcomes</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-wa btn-sm nav-cta" data-wa="default" href="#">WhatsApp Us</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow"><span class="sticker">⚡ 2-Week English + Future-Skills Sprint · Ages 9–14</span></div>
+      <h1 class="hero-title">Two weeks. Ten sessions.<br>One <span class="hl">confident</span> kid.</h1>
+      <p class="lead">
+        SPARK Sprint is a live, in-person sprint where kids build real computer habits,
+        learn to think with AI, chase what they are curious about — and present it all in English.
+        It ends with a showcase you will actually want to watch.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-wa btn-lg" data-wa="default" href="#">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.5-.3-3 .8.8-2.9-.3-.5A8 8 0 0 1 12 4zm-3.1 4.2c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.9 4.4 3.9 2.2.8 2.6.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2.2-1.4-.8-.8-1.2-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.3z"/></svg>
+          Show Interest on WhatsApp
+        </a>
+        <a class="btn btn-lg" href="#journey">See the 10-day journey ↓</a>
+      </div>
+      <p class="cta-note">Ask for the <b>syllabus</b>, <b>next batch dates</b> &amp; the <b>pilot fee</b> — we reply fast ⚡</p>
+      <div class="trust-row">
+        <span class="chip"><span class="dot d-coral"></span>Max 5 kids per batch</span>
+        <span class="chip"><span class="dot d-teal"></span>Evenings 6:30–7:45 PM</span>
+        <span class="chip"><span class="dot d-yellow"></span>100% English (gentle)</span>
+        <span class="chip"><span class="dot d-sky"></span>Personal insight report</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <span class="tape tl"></span><span class="tape tr"></span>
+      <div class="bubble">Hi! I'm <b>Sparky</b> — your kid's future robot bestie. Let's build something cool! ⚡</div>
+      <div class="sparky-wrap">
+        <svg class="sparky" width="260" height="285" viewBox="0 0 260 285" role="img" aria-label="Sparky the robot mascot">
+          <ellipse cx="130" cy="272" rx="72" ry="9" fill="rgba(41,36,29,.12)"/>
+          <line x1="130" y1="16" x2="130" y2="46" stroke="#29241D" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="130" cy="13" r="9" fill="#FFC93C" stroke="#29241D" stroke-width="5"/>
+          <rect x="39" y="80" width="15" height="36" rx="7" fill="#FF6B4A" stroke="#29241D" stroke-width="5"/>
+          <rect x="206" y="80" width="15" height="36" rx="7" fill="#FF6B4A" stroke="#29241D" stroke-width="5"/>
+          <rect x="55" y="44" width="150" height="106" rx="30" fill="#FFFDF8" stroke="#29241D" stroke-width="6"/>
+          <circle cx="101" cy="93" r="11" fill="#29241D"/>
+          <circle cx="159" cy="93" r="11" fill="#29241D"/>
+          <circle cx="105" cy="89" r="3.5" fill="#fff"/>
+          <circle cx="163" cy="89" r="3.5" fill="#fff"/>
+          <ellipse cx="82" cy="114" rx="9" ry="6" fill="#FF8FB1" opacity=".85"/>
+          <ellipse cx="178" cy="114" rx="9" ry="6" fill="#FF8FB1" opacity=".85"/>
+          <path d="M112 120 Q130 134 148 120" fill="none" stroke="#29241D" stroke-width="6" stroke-linecap="round"/>
+          <rect x="118" y="150" width="24" height="14" rx="5" fill="#FFFDF8" stroke="#29241D" stroke-width="5"/>
+          <rect x="70" y="164" width="120" height="78" rx="24" fill="#FFFDF8" stroke="#29241D" stroke-width="6"/>
+          <path d="M134 176 L117 206 L130 206 L125 230 L146 198 L132 198 Z" fill="#FFC93C" stroke="#29241D" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M70 182 Q44 192 40 216" fill="none" stroke="#29241D" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="40" cy="221" r="10" fill="#0FB5A5" stroke="#29241D" stroke-width="5"/>
+          <path d="M190 182 Q216 168 224 148" fill="none" stroke="#29241D" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="227" cy="143" r="10" fill="#FF6B4A" stroke="#29241D" stroke-width="5"/>
+          <g class="star-tw">
+            <path d="M238 108 l4.2 8.6 9.4 1.4 -6.8 6.6 1.6 9.3 -8.4 -4.4 -8.4 4.4 1.6 -9.3 -6.8 -6.6 9.4 -1.4 Z" fill="#FFC93C" stroke="#29241D" stroke-width="4" stroke-linejoin="round"/>
+          </g>
+          <rect x="92" y="242" width="26" height="24" rx="9" fill="#0FB5A5" stroke="#29241D" stroke-width="5"/>
+          <rect x="142" y="242" width="26" height="24" rx="9" fill="#0FB5A5" stroke="#29241D" stroke-width="5"/>
+        </svg>
+      </div>
+      <div class="stage-badges">
+        <span class="chip">🌟 Day 10 Presenter</span>
+        <span class="chip">🤖 AI Whiz</span>
+        <span class="chip">🗣️ English Star</span>
+      </div>
+      <svg class="doodle dd-star" width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><path d="M23 3 l5 10.5 11.6 1.9 -8.3 8.1 2 11.5 -10.3 -5.4 -10.3 5.4 2 -11.5 -8.3 -8.1 11.6 -1.9 Z" fill="#FF8FB1" stroke="#29241D" stroke-width="3.5" stroke-linejoin="round"/></svg>
+      <svg class="doodle dd-squig" width="64" height="34" viewBox="0 0 64 34" aria-hidden="true"><path d="M4 24 Q10 6 16 18 T28 18 T40 18 T52 18 T60 12" fill="none" stroke="#0FB5A5" stroke-width="5" stroke-linecap="round"/></svg>
+      <svg class="doodle dd-ring" width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="12" fill="none" stroke="#5AB6FF" stroke-width="6"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track">
+    <span>ENGLISH ✦</span><span>AI LITERACY ✦</span><span>CLEAR THINKING ✦</span><span>CONFIDENCE ✦</span><span>CURIOSITY ✦</span><span>PRESENTING ✦</span>
+    <span>ENGLISH ✦</span><span>AI LITERACY ✦</span><span>CLEAR THINKING ✦</span><span>CONFIDENCE ✦</span><span>CURIOSITY ✦</span><span>PRESENTING ✦</span>
+  </div>
+</div>
+
+<!-- ================= WHY ================= -->
+<section id="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-teal">Why parents say yes</span>
+      <h2 class="sec-title">A small bet, a big spark</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#FF6B4A" stroke-width="6" stroke-linecap="round"/></svg>
+      <p class="sec-sub">Not another year-long commitment. A sharp, complete two-week sprint — with proof at the end.</p>
+    </div>
+    <div class="why-grid">
+      <div class="card why-card reveal">
+        <div class="w-emoji c1">🗓️</div>
+        <h3>Just two weeks. Really.</h3>
+        <p>A complete sprint with a clear start and finish — no long-term lock-ins, no mid-course dragging. Love it? The next sprint is always around the corner.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="w-emoji c2">🧭</div>
+        <h3>Skills that travel</h3>
+        <p>Clean computer habits, structured notes, thinking <em>with</em> AI instead of copying it. Useful in every subject, every project, every job after.</p>
+      </div>
+      <div class="card why-card reveal">
+        <div class="w-emoji c3">🎤</div>
+        <h3>Proof you can watch</h3>
+        <p>Day 10: your child presents their own mini-project in English — live. Then you take home a written insight report on how they think and communicate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOURNEY ================= -->
+<section id="journey">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-yellow">The syllabus, but fun</span>
+      <h2 class="sec-title">The 10-day journey</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#0FB5A5" stroke-width="6" stroke-linecap="round"/></svg>
+      <p class="sec-sub">Ten missions. Two worlds. One English-speaking explorer at the end of it.</p>
+    </div>
+
+    <div class="jpath">
+      <div class="world reveal"><span class="sticker sec-tag-teal">🧭 World 1 — Discover (Days 1–5)</span></div>
+
+      <div class="day reveal"><span class="dot">1</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🧊</span><div><div class="d-title">Icebreaker &amp; Digital Everyday</div><div class="d-sub">Who's who — in English. Then files, folders, shortcuts and smart searching.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Fun introductions in English — no "my English is weak" allowed on Day 1</li>
+              <li>Digital hygiene: tidy folders, handy shortcuts, smart searching, staying safe</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: a clean digital desk to work from all week</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">2</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🤖</span><div><div class="d-title">How Computers &amp; AI Actually Work</div><div class="d-sub">The magic trick explained in plain English.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>What AI really is: pattern-spotting, not magic</li>
+              <li>Why AI guesses — and sometimes flat-out makes things up</li>
+              <li>Safe vs unsafe use: when to trust it, when to double-check</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: a healthy scepticism for confident AI use</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">3</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">💬</span><div><div class="d-title">Prompting &amp; Thinking Clearly</div><div class="d-sub">Talk to AI like a pro: context, role, format, constraints.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Giving crystal-clear instructions — the SPARK way</li>
+              <li>Spotting weak, vague answers like a detective</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: a reusable formula for asking anything well</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">4</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">📝</span><div><div class="d-title">Practical Computer Productivity</div><div class="d-sub">Documents, tables and notes that look like a pro made them.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Clean documents, simple tables and lists</li>
+              <li>Naming and saving work so you can actually find it later</li>
+              <li>Live walkthrough of a mini-project template</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: work habits that make projects painless</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">5</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🔎</span><div><div class="d-title">Interest Discovery Lab I</div><div class="d-sub">Try every spark: stories, games, science, design, sports, history, music.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Guided curiosity prompts across 6–8 topic sparks</li>
+              <li>"What makes you go OOOH?" — structured exploration time</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: a shortlist of what genuinely lights them up</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="world w2 reveal"><span class="sticker">🚀 World 2 — Build &amp; Shine (Days 6–10)</span></div>
+
+      <div class="day reveal"><span class="dot">6</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🎯</span><div><div class="d-title">Interest Discovery Lab II</div><div class="d-sub">Pick ONE spark and turn it into a mini-project.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>From five half-ideas to one focused, finishable project</li>
+              <li>Choose the build: an illustrated story, a quiz or a fact guide</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: a project scoped small enough to actually finish</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">7</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🗣️</span><div><div class="d-title">Structure &amp; Storytelling in English</div><div class="d-sub">Raw notes → crisp talk: Hook, Points, Takeaway.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Turning notes into a clear 3-part flow</li>
+              <li>Speaking in short, natural sentences — not reading off a screen</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: a talk structure they'll use for life</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">8</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🖼️</span><div><div class="d-title">Slide &amp; Visual Clarity</div><div class="d-sub">Make slides that help — not walls of text.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Less text, more breathing room — the golden rule</li>
+              <li>Strong headings, visuals that carry the story</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: visual taste that stands out in every school submission</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">9</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🎬</span><div><div class="d-title">Dress Rehearsal &amp; Q&amp;A</div><div class="d-sub">Full run-through + handling "but why?" questions in English.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>Timed practice of the full mini-presentation</li>
+              <li>Two concrete tips per kid: one strength, one tweak</li>
+              <li>Friendly "why / how" Q&amp;A warm-ups</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: show-day nerves → show-day swagger</span>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="day reveal"><span class="dot">10</span>
+        <div class="card day-card">
+          <div class="d-head"><span class="d-emoji">🌟</span><div><div class="d-title">Showcase &amp; Parent Debrief</div><div class="d-sub">Kids present. Parents watch. Reports go home.</div></div><span class="chev">›</span></div>
+          <div class="d-body"><div>
+            <ul class="d-list">
+              <li>A short showcase by every explorer — you're invited</li>
+              <li>Real audience, real applause, real questions</li>
+              <li>Every parent receives a personal insight report</li>
+            </ul>
+            <span class="takeaway">🎯 Take-away: visible progress + a clear path forward</span>
+          </div></div>
+        </div>
+      </div>
+    </div>
+    <p class="journey-hint reveal">👆 Tap any day to peek inside — every session runs fully in English, gently.</p>
+  </div>
+</section>
+
+<!-- ================= TRY / DEMOS ================= -->
+<section id="try">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-coral">Try it — 30 seconds</span>
+      <h2 class="sec-title">A taste of the sprint</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#8C6FFF" stroke-width="6" stroke-linecap="round"/></svg>
+      <p class="sec-sub">Two tiny demos of what your kid will be doing by Day 3 and Day 5.</p>
+    </div>
+    <div class="try-grid">
+
+      <div class="card demo reveal">
+        <span class="demo-tag">DEMO 1 · DAY 3</span>
+        <h3>The prompt superpower 💬</h3>
+        <p class="scene">Your kid asks AI to help write a birthday poem for grandma. 🎂 Same AI, two very different kids of thinking:</p>
+        <div class="pp-toggle">
+          <button class="pp-btn on" data-side="lazy" type="button">😴 The lazy way</button>
+          <button class="pp-btn" data-side="spark" type="button">⚡ The SPARK way</button>
+        </div>
+        <div class="pp-panel show" data-side="lazy">
+          <div class="lbl">The prompt</div>
+          <div class="pp-prompt">"write a poem"</div>
+          <div class="lbl">What AI wrote back</div>
+          <div class="pp-result">Roses are red,
+violets are blue,
+it is your birthday,
+happy birthday to you.</div>
+          <span class="verdict">😐 Meh. Zero clues given — so AI returned the most generic poem in history. Grandma deserves better.</span>
+        </div>
+        <div class="pp-panel" data-side="spark">
+          <div class="lbl">The prompt — notice the ingredients</div>
+          <div class="pp-prompt">"<mark class="m-role">You are a fun poet.</mark> Write a <mark class="m-fmt">6-line rhyming</mark> birthday poem <mark class="m-ctx">for my grandma Meera, who loves gardening and mango pickle.</mark> <mark class="m-x">Keep the words simple enough for a 10-year-old to read aloud.</mark>"</div>
+          <div class="legend">
+            <span class="chip"><span class="dot d-sky"></span>🎭 Role</span>
+            <span class="chip"><span class="dot d-pink"></span>🧠 Context</span>
+            <span class="chip"><span class="dot d-yellow"></span>📏 Format</span>
+            <span class="chip"><span class="dot d-teal"></span>✨ Extras</span>
+          </div>
+          <div class="lbl">What AI wrote back</div>
+          <div class="pp-result">Grandma Meera, hip hooray —
+it's your birthday today!
+Your tomatoes win the county prize,
+your mango pickle meets my hungry eyes.
+But the sweetest crop you grow, I see,
+is me — your number one fan, aged ten-and-three.</div>
+          <span class="verdict">🤯 Same kid. Same AI. Better thinking. <b>That's Day 3.</b></span>
+        </div>
+      </div>
+
+      <div class="card demo reveal">
+        <span class="demo-tag">DEMO 2 · DAY 5</span>
+        <h3>The Spark Finder 🔎</h3>
+        <p class="scene">Not sure what lights your kid up? That's literally our Day 5 job. Take a guess below —</p>
+        <div class="sf-btns">
+          <button class="sf-btn" data-spark="story" type="button" title="Story spark">📖</button>
+          <button class="sf-btn" data-spark="space" type="button" title="Space & science spark">🚀</button>
+          <button class="sf-btn" data-spark="game" type="button" title="Game spark">🎮</button>
+          <button class="sf-btn" data-spark="art" type="button" title="Art & design spark">🎨</button>
+          <button class="sf-btn" data-spark="sport" type="button" title="Sports spark">⚽</button>
+          <button class="sf-btn" data-spark="music" type="button" title="Music spark">🎵</button>
+        </div>
+        <div class="sf-out"><div class="sf-empty">👆 Tap a spark to see the mini-project it could become…</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= OUTCOMES ================= -->
+<section id="outcomes">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-sky">Outcomes, not worksheets</span>
+      <h2 class="sec-title">What your child takes home</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="out-grid">
+      <div class="card out-card reveal">
+        <div class="out-emoji">🛠️</div>
+        <h3>A mini-project, really theirs</h3>
+        <p>Built around their own interest — an illustrated story, a quiz, a fact guide. Their idea, their build, their name on it.</p>
+      </div>
+      <div class="card out-card reveal">
+        <div class="out-emoji">🎤</div>
+        <h3>A 5-minute showcase</h3>
+        <p>Day 10: hook → points → takeaway, presented in English to a real audience (you). Plus a friendly live Q&amp;A.</p>
+      </div>
+      <div class="card out-card reveal">
+        <div class="out-emoji">📄</div>
+        <h3>A personal insight report</h3>
+        <p>One honest, warm page — not marks. Observations on how your child thinks, communicates and solves problems, plus simple next steps at home.</p>
+        <button class="peek-btn" type="button" data-peek="rp1">👀 Peek inside the report</button>
+        <div class="peek-body" id="rp1"><div>
+          <ol class="report-parts">
+            <li>Snapshot &amp; mini-project summary</li>
+            <li>Communication &amp; spoken English</li>
+            <li>Problem-solving &amp; digital habits</li>
+            <li>Curiosity &amp; interest signals</li>
+            <li>Practical next steps at home</li>
+          </ol>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT RUNS ================= -->
+<section id="how">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-yellow">Practical stuff</span>
+      <h2 class="sec-title">How a sprint runs</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#FF6B4A" stroke-width="6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="how-grid">
+      <div class="card tile reveal"><span class="tile-ic">🗓️</span><div><h4>Format</h4><p>Mon–Fri · 10 sessions × 75 min</p></div></div>
+      <div class="card tile reveal"><span class="tile-ic">⏰</span><div><h4>Timings</h4><p>Evenings 6:30–7:45 PM · weekend intensive slots on request</p></div></div>
+      <div class="card tile reveal"><span class="tile-ic">📍</span><div><h4>Venue</h4><p>In-person — exact venue &amp; directions shared on WhatsApp</p></div></div>
+      <div class="card tile reveal"><span class="tile-ic">👧👦</span><div><h4>Group size</h4><p>Max 5 kids per batch — real attention, every session</p></div></div>
+      <div class="card tile reveal"><span class="tile-ic">💸</span><div><h4>Fee</h4><p>Special pilot price for our first batches — <a data-wa="fee" href="#">ask on WhatsApp</a></p></div></div>
+      <div class="card tile reveal"><span class="tile-ic">🚀</span><div><h4>Next batch</h4><p>New batches start every month — <a data-wa="dates" href="#">message for the next date</a></p></div></div>
+    </div>
+    <div class="how-cta reveal">
+      <a class="btn btn-coral btn-lg" data-wa="default" href="#">Reserve a seat on WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-teal">Hello, I'm Varnika</span>
+      <h2 class="sec-title">Meet your Mission Guide</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#0FB5A5" stroke-width="6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="card about-card reveal">
+      <div class="avatarV">V</div>
+      <div>
+        <h3>I build everything first. Then I teach it.</h3>
+        <p>Here's my teaching promise: <b>I complete every activity myself — the Day 4 documents, the Day 6 projects — before your child ever sees it.</b> So when a kid gets stuck, I already know the exact spot. I got stuck there first.</p>
+        <p>Between sessions I keep a log of every tricky question and every English phrase my explorers reached for — and I come back the next evening with a better answer. Small batches mean I actually see your kid.</p>
+        <p>And everything runs in English: gently, with little vocabulary prompts and zero harsh corrections. It's about <b>confident progress, not perfect grammar.</b></p>
+        <div class="v-badges">
+          <span class="chip">🔧 Builds first, teaches second</span>
+          <span class="chip">📓 Keeps a question log</span>
+          <span class="chip">🌱 English, the kind way</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="sticker sec-tag-coral">Honest answers</span>
+      <h2 class="sec-title">Questions parents ask</h2>
+      <svg class="squig" width="190" height="14" viewBox="0 0 190 14" aria-hidden="true"><path d="M3 9 Q12 2 21 8 T40 8 T60 8 T80 8 T100 8 T120 8 T140 8 T160 8 T187 7" fill="none" stroke="#FF8FB1" stroke-width="6" stroke-linecap="round"/></svg>
+    </div>
+    <div class="faq-list">
+      <div class="card faq-item reveal">
+        <button class="faq-q" type="button">My child's English isn't strong yet. Will they cope?<span class="fq-ic">+</span></button>
+        <div class="faq-a"><div><p>That's exactly the point. Sessions run in English so kids practice speaking naturally in a low-pressure room — with gentle vocabulary prompts instead of corrections. Activities flex to each child's comfort level. It's about progress, not perfection.</p></div></div>
+      </div>
+      <div class="card faq-item reveal">
+        <button class="faq-q" type="button">Is 9–14 the right age?<span class="fq-ic">+</span></button>
+        <div class="faq-a"><div><p>If your child is 9–14 and even slightly curious about computers, yes. Younger or older? Message us anyway — as batches grow, we plan to split into tighter age groups so every kid gets a just-right challenge.</p></div></div>
+      </div>
+      <div class="card faq-item reveal">
+        <button class="faq-q" type="button">What if Varnika has to travel mid-batch?<span class="fq-ic">+</span></button>
+        <div class="faq-a"><div><p>She won't. Batches run as fixed two-week sprints with clear start and end dates, planned cleanly around her calendar. No mid-course disruptions, ever — that's the whole idea of the sprint format.</p></div></div>
+      </div>
+      <div class="card faq-item reveal">
+        <button class="faq-q" type="button">What does my child need to bring?<span class="fq-ic">+</span></button>
+        <div class="faq-a"><div><p>Curiosity and a water bottle. A laptop if you have one — tell us on WhatsApp when you book your seat and we'll help sort the rest. No child is turned away for tech.</p></div></div>
+      </div>
+      <div class="card faq-item reveal">
+        <button class="faq-q" type="button">How big is a batch, really?<span class="fq-ic">+</span></button>
+        <div class="faq-a"><div><p>Small on purpose: capped at 5 kids. Every explorer gets eyes-on attention every single session — and every parent gets a report written about their child, not a template.</p></div></div>
+      </div>
+      <div class="card faq-item reveal">
+        <button class="faq-q" type="button">How do we join?<span class="fq-ic">+</span></button>
+        <div class="faq-a"><div><p>Message us on WhatsApp and ask for the syllabus, the next start date and the pilot fee. Seats are confirmed first-come, first-served — batches are tiny, so early birds genuinely win.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section id="join">
+  <div class="container">
+    <div class="join-card reveal">
+      <h2>Ready to light the spark? ⚡</h2>
+      <p>Batches are capped at 5 kids — and our first batches get pilot pricing. Both are first-come, first-served.</p>
+      <div class="join-btns">
+        <a class="btn btn-wa btn-lg" data-wa="default" href="#">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.5-.3-3 .8.8-2.9-.3-.5A8 8 0 0 1 12 4zm-3.1 4.2c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.9 4.4 3.9 2.2.8 2.6.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2.2-1.4-.8-.8-1.2-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.3z"/></svg>
+          Message us on WhatsApp
+        </a>
+        <a class="btn btn-lg" href="#journey">Replay the journey</a>
+      </div>
+      <p class="join-alt"><a href="assignment/index.html">Already enrolled? Open the Explorer Log 📓 →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="container foot-in">
+    <a class="logo" href="#top" style="transform:rotate(-1deg)">SPARK <span class="bolt">⚡</span> Sprint</a>
+    <div class="foot-links">
+      <a href="#journey">Journey</a>
+      <a href="#try">Try It</a>
+      <a href="#faq">FAQ</a>
+      <a href="assignment/index.html">Explorer Log</a>
+      <a data-wa="default" href="#">WhatsApp</a>
+    </div>
+    <p class="foot-note">© <span id="year">2026</span> SPARK Sprint · Light the spark. Build the skills.</p>
+  </div>
+</footer>
+
+<!-- floating WhatsApp -->
+<a class="wa-float" data-wa="default" href="#" aria-label="Chat on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.5-.3-3 .8.8-2.9-.3-.5A8 8 0 0 1 12 4zm-3.1 4.2c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.9 4.4 3.9 2.2.8 2.6.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.6-2.2-1.4-.8-.8-1.2-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.6-.7c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.3z"/></svg>
+</a>
+
+<script>
+/* ============================================================
+   QUICK EDIT — change your WhatsApp number here once.
+   Format: country code + number, digits only (no +, spaces or
+   dashes). Example: '919500126008' means +91 95001 26008.
+   ============================================================ */
+var WHATSAPP_NUMBER = '919500126008';
+var TUTOR_NAME = 'Varnika';
+
+/* ---------- WhatsApp links ---------- */
+(function(){
+  var msgs = {
+    default: "Hi " + TUTOR_NAME + "! I found the SPARK Sprint page and I'm interested for my child (age __). Please share the syllabus, the next batch dates and the pilot fee. Thanks!",
+    fee:     "Hi " + TUTOR_NAME + "! Could you share the pilot fee for the next SPARK Sprint batch?",
+    dates:   "Hi " + TUTOR_NAME + "! When does the next SPARK Sprint batch start? Please share the dates."
+  };
+  var base = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=';
+  document.querySelectorAll('[data-wa]').forEach(function(el){
+    var key = el.getAttribute('data-wa');
+    el.href = base + encodeURIComponent(msgs[key] || msgs.default);
+    el.target = '_blank';
+    el.rel = 'noopener';
+  });
+})();
+
+/* ---------- Journey cards (tap to open) ---------- */
+document.querySelectorAll('.day-card').forEach(function(card){
+  card.addEventListener('click', function(e){
+    if (e.target.closest('a')) return;
+    card.classList.toggle('open');
+  });
+});
+
+/* ---------- FAQ (one open at a time) ---------- */
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  items.forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click', function(){
+      var wasOpen = item.classList.contains('open');
+      items.forEach(function(x){ x.classList.remove('open'); });
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+})();
+
+/* ---------- Prompt demo toggle ---------- */
+(function(){
+  var btns = document.querySelectorAll('.pp-btn');
+  var panels = document.querySelectorAll('.pp-panel');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.classList.toggle('on', x === b); });
+      panels.forEach(function(p){ p.classList.toggle('show', p.getAttribute('data-side') === b.getAttribute('data-side')); });
+    });
+  });
+})();
+
+/* ---------- Spark Finder ---------- */
+(function(){
+  var sparks = {
+    story: { emoji:'📖', title:'Story Spark', line:'Narrates dinner-table drama like a Netflix trailer.', build:'Day 6 build: an illustrated mini-storybook, presented in English.' },
+    space: { emoji:'🚀', title:'Space & Science Spark', line:'Asks "but WHY?" about 47 times a day. We love that kid.', build:'Day 6 build: a jaw-dropping fact guide — black holes, sharks or the human body.' },
+    game:  { emoji:'🎮', title:'Game Spark', line:'Explains game rules better than the official tutorial.', build:'Day 6 build: a quiz show for the family — they write the questions, you play.' },
+    art:   { emoji:'🎨', title:'Art & Design Spark', line:'Doodles on every page except the right one.', build:'Day 6 build: a fact poster or storybook where the pictures do the talking.' },
+    sport: { emoji:'⚽', title:'Sports Spark', line:'Knows the stats, defends the team, never misses a match.', build:'Day 6 build: a player or club fact guide — stats, charts, greatest moments.' },
+    music: { emoji:'🎵', title:'Music Spark', line:'Hums a soundtrack for every situation, including homework.', build:'Day 6 build: a guide to a favourite singer or instrument, with a playlist story.' }
+  };
+  var btns = document.querySelectorAll('.sf-btn');
+  var out = document.querySelector('.sf-out');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.classList.toggle('on', x === b); });
+      var s = sparks[b.getAttribute('data-spark')];
+      out.innerHTML = '<div class="sf-card">' +
+        '<div class="sf-line">' + s.emoji + ' ' + s.title + '</div>' +
+        '<div class="sf-build">🎯 ' + s.build + '</div>' +
+        '<p>' + s.line + '</p></div>';
+    });
+  });
+})();
+
+/* ---------- Peek (report parts) ---------- */
+document.querySelectorAll('.peek-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var body = document.getElementById(btn.getAttribute('data-peek'));
+    var open = body.classList.toggle('open');
+    btn.textContent = open ? '🙈 Close the report' : '👀 Peek inside the report';
+  });
+});
+
+/* ---------- Scroll reveal ---------- */
+(function(){
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+
+/* ---------- Year ---------- */
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
